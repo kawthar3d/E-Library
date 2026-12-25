@@ -10,10 +10,9 @@ E-Library is a digital library interface designed to provide users with an intui
 
 The project focuses on user interface design, navigation, usability, and interactive prototyping.
 
-🎨 Live Prototype
+## 🎨 Live Prototype
 
-👉 Explore the Interactive E-Library Prototype on Figma
-
+👉 [Explore the Interactive E-Library Prototype on Figma](https://www.figma.com/proto/G73fxdroc2ahiDp3LcyRsn/PROJECT-HCI?page-=&node-id=25-30&starting-point-node-id=25%3A30)
 🛠️ Tools Used
 
 * Figma
